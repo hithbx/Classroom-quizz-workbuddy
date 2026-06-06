@@ -1,0 +1,12 @@
+{
+  "pages": [
+    { "path": "pages/teacher/login", "style": { "navigationBarTitleText": "教师登录", "navigationBarBackgroundColor": "#1a3a5c", "navigationBarTextStyle": "white" } },
+    { "path": "pages/teacher/courses", "style": { "navigationBarTitleText": "课程定制", "navigationBarBackgroundColor": "#1a3a5c", "navigationBarTextStyle": "white" } },
+    { "path": "pages/teacher/quiz-create", "style": { "navigationBarTitleText": "考题定制", "navigationBarBackgroundColor": "#1a3a5c", "navigationBarTextStyle": "white" } },
+    { "path": "pages/teacher/quiz-monitor", "style": { "navigationBarTitleText": "考试监控", "navigationBarBackgroundColor": "#1a3a5c", "navigationBarTextStyle": "white" } },
+    { "path": "pages/teacher/history", "style": { "navigationBarTitleText": "历史查询", "navigationBarBackgroundColor": "#1a3a5c", "navigationBarTextStyle": "white" } },
+    { "path": "pages/teacher/export", "style": { "navigationBarTitleText": "成绩导出", "navigationBarBackgroundColor": "#1a3a5c", "navigationBarTextStyle": "white" } },
+    { "path": "pages/student/answer", "style": { "navigationBarTitleText": "随堂答题", "navigationBarBackgroundColor": "#1a3a5c", "navigationBarTextStyle": "white" } }
+  ],
+  "globalStyle": { "navigationBarTextStyle": "white", "navigationBarTitleText": "哈工大（威海）课堂随测", "navigationBarBackgroundColor": "#1a3a5c", "backgroundColor": "#f0f2f5" }
+}

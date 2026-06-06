@@ -1,0 +1,14 @@
+{
+  "name": "classroom-quiz",
+  "version": "1.0.0",
+  "description": "哈工大（威海）课堂随堂测试系统",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "build:h5-prod": "uni build --mode production"
+  },
+  "keywords": ["uni-app", "classroom", "quiz"],
+  "author": "哈工大（威海）",
+  "license": "MIT"
+}
